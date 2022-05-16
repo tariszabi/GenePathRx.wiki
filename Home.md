@@ -1,7 +1,7 @@
 
 ![GenePathLogo](https://user-images.githubusercontent.com/45495742/168670846-dc26092f-2ac0-468c-b195-fca73398d0d0.jpg)
 
-### **GenePathRx**
+**## GenePathRx**
 
 A gene-gene interaction model-based drug sensitivity prediction algorithm using public database information and patient/cell line multi-omics data for predictions. GenePathRx was validated using the GDSC2 cancer cell line dataset as well as breast cancer patient-derived organoid data and has been demonstrated to provide high accuracy predictions.
 
